@@ -20,7 +20,7 @@ The following instructions will walk you through creating the Boston Data Alexa 
 
 Clone this repo and navigate to the **voiceapp311/mycity/mycity/deploy_tools** directory and run the following command using Python 3:
 
-__python deploy_tools.py -p__
+>python deploy_tools.py -p
 
 This will generate the lambda_function.zip archive (two levels up in the directory), which you will need later.
 
