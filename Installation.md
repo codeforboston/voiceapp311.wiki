@@ -4,11 +4,12 @@ In order to create an Alexa skill we need to configure two main components:
 
 1. The Alexa skill itself.
 
-This is done on the Amazon developers page (https://developer.amazon.com). Here you need to configure an Alexa skill, allowing Alexa to understand and react to user voice commands.
+   This is done on the Amazon developers page (https://developer.amazon.com). Here you need to configure an Alexa skill, 
+   allowing Alexa to understand and react to user voice commands.
 
 2. An Amazon Web Service (AWS) lambda function to run our application logic.
 
-This is done on the AWS console (https://console.aws.amazon.com/lambda)
+   This is done on the AWS console (https://console.aws.amazon.com/lambda)
 
 Finally, we need to connect the Alexa skill to run our lambda function when it is activated.
 
