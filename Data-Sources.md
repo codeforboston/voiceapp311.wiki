@@ -1,4 +1,6 @@
 ## Notes on open data sources for Boston
+
+We do not limit ourselves to a single data source. Below you can find brief descriptions of some of the data sets made available by the city of Boston.
  
 ### https://recollect.net
 
@@ -11,21 +13,7 @@ trash_intent.py accesses the information at recollect.net
 jmartini noted on 02/13/2018 in issue #39: "The Boston digital team stated that the trash day info at data.boston.gov is often out of date. They are currently using a 3rd party called ReCollect to manage the newest trash day info."
 
 
-### https://recollect.net
-
-This is the new (third party) source for Boston's trash day address information.  
-Boston's trash day schedule here: https://www.boston.gov/trash-day-schedule
-labelled 'Powered by ReCollect'.
-
-trash_intent.py accesses the information at recollect.net
-
-jmartini noted on 02/13/2018 in issue #39: "The Boston digital team stated that the trash day info at data.boston.gov is often out of date. They are currently using a 3rd party called ReCollect to manage the newest trash day info."
-
 ### https://data.boston.gov
-
-**DEPRECATED** 
-ReCollect is now used as the (third party) source for trash day schedules.
-No intent currently accesses data.boston.gov.
 
 This is the new portal for Boston's open data efforts. This site uses a tool
 called CKAN, which describes itself as follows:
@@ -36,9 +24,7 @@ called CKAN, which describes itself as follows:
    >collect a lot of data.
 
 CKAN sites are organized by datasets, which can be made available in multiple
-formats. AnalyzeBoston contains 131 datasets as of this writing. Searching the
-datasets for "trash" returns 4 results, including one we can use for this
-project: **trash schedules by address**. The API for that dataset can be found
+formats. AnalyzeBoston contains 131 datasets as of this writing. The API for a dataset can be found
 by following the link to the dataset and then selecting **preview**. On the
 preview page there is a **DATA API** link.
 
