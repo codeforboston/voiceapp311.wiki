@@ -1,5 +1,7 @@
 ## Installation
 
+### Installation Overview
+
 In order to create an Alexa skill we need to configure two main components: 
 1. The Alexa skill itself.
  
@@ -10,8 +12,7 @@ In order to create an Alexa skill we need to configure two main components:
 
    This is done on the AWS console (https://console.aws.amazon.com/lambda)
    
-Finally, we need to connect the Alexa skill to run our lambda function when it 
-is activated.
+Finally, we need to connect the two, allowing our Alexa skill to run our lambda function when a user opens the skill or invokes one of its intents.
 
 The following instructions will walk you through creating the Boston Info Alexa
 skill, a new lambda function containing the Boston Info application, and then
