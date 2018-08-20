@@ -1,27 +1,104 @@
 ## Installation
 
-In order to create an Alexa skill we need to configure two main components:
-
+In order to create an Alexa skill we need to configure two main components: 
 1. The Alexa skill itself.
-
-   This is done on the Amazon developers page (https://developer.amazon.com). Here you need to configure an Alexa skill, 
-   allowing Alexa to understand and react to user voice commands.
-
-2. An Amazon Web Service (AWS) lambda function to run our application logic.
+ 
+   This is done on the Amazon developers page (https://developer.amazon.com). 
+   Here you need to configure an Alexa skill, allowing Alexa to understand 
+   and react to user voice commands.
+2. An Amazon Web Service (AWS) lambda function to run our application logic. 
 
    This is done on the AWS console (https://console.aws.amazon.com/lambda)
+   
+Finally, we need to connect the Alexa skill to run our lambda function when it 
+is activated.
 
-Finally, we need to connect the Alexa skill to run our lambda function when it is activated.
+The following instructions will walk you through creating the Boston Info Alexa
+skill, a new lambda function containing the Boston Info application, and then
+connecting the two together.
 
-The following instructions will walk you through creating the Boston Data Alexa skill, a new lambda function containing the Boston Data application, and then connecting the two together.
+**NOTE:** The UIs for some of the consoles used below change frequently, 
+however the general workflow is the same.
 
-**NOTE:** The UIs for some of the consoles used below change frequently, however the general workflow is the same.
+### Before you start
+Clone this repo and navigate to the **voiceapp311/mycity/mycity/deploy_tools**
+directory and run the following command using Python 3:
+```
+python deploy_tools.py -p
+```
+This will generate the lambda_function.zip archive (two levels up in the
+directory), which you will need later.
 
-**Before you start**
+### Part 1: Amazon Developer
+1. Go to the Amazon developers page (https://developer.amazon.com) and log in.
+2. Create a new **Alexa Skill** and name it Boston Info.
+3. In the **Choose a model** section, choose **Custom** and choose **Create skill**.
+   Leave everything else as is, click **Save** at the bottom, then **Next**.
+4. In the **Interaction Model** section of the skill:
+   * In **Invocation name** section, put **boston info**.
+   * In the **JSON editor** input box, paste the contents of 
+     [en_US.json](mycity/platforms/amazon/models/en_US.json).
+   * Leave the **Slot Types** section blank.
+   * Click **Save model**
+5. Click **3.Build Model** on the right or **Build Model** on the top.
+6. Leave this tab open as you will enter information from your **Lambda** 
+   function into the **Configuration** section later. 
 
-Clone this repo and navigate to the **voiceapp311/mycity/mycity/deploy_tools** directory and run the following command using Python 3:
+### Part 2: AWS Lambda
+1. Open a new tab and log in to AWS (https://aws.amazon.com)
+2. Open a new tab and navigate to the AWS console again. Search for **IAM**:
+   * Select **Roles**.
+   * Select **Create role**.
+   * Under **AWS service** select **Lambda**.
+   * Under **Permissions** search for *basic* and you should see 
+     **AWSLambdaBasicExecutionRole**. Select it.
+   * Name your role **lambda_basic_execution** (it can be anything, but this is 
+     the name we use).
+3. Search for **Lambda** and select **Create function** (and **Author 
+   from scratch**).
+4. Make sure you're in **US East (N. Virginia)** region (top right) - this is the region
+	for which Alexa Skill Kit is available.
+5. Under **Author from scratch** info:
+   * give your Lambda the name **BostonData**
+   * For the runtime select **Python 3.6**
+   * For the role, select **Choose existing role** and select 
+     **lambda_basic_execution** (the role we created above).
+6. Under **Triggers**, click **Alexa Skills Kit** from the menu on the left
+   and it will appear in the empty dashed rectangle.
+   * You will also need to enter the **Skill ID (also called Application ID)**. 
+     This can be found on the developer.amazon.com console for your skill. 
+	(go to your skill list by clicking **Your Skills**, you can see it under the skill name).
+7. Click the uppermost box in the tree named **BostonData** (next to the
+   orange icon) to open and modify the **Function code** section:
+    * **Code entry type**: **Upload a .zip file** pulldown.
+        * Click on the "upload" button, and browse to and select the
+          **lambda_function.zip** archive created earlier.
+    * **Runtime**: Python 3.6
+    * **Handler**: lambda_function.lambda_handler
+8. **Save**.
+9. In the upper right you'll see a **ARN**. Copy this and go back to the tab
+   you have open from Part 1.
+10. Set up a Google API key environment key.
+    
+    Some of the intents require access to Google distance matrix which requires 
+    an access key to the Google API. In order to run these skills you will
+    need your own access key which can be created by going to the [Google
+    Distance Matrix developer site](https://developers.google.com/maps/documentation/distance-matrix/start)
+    and clicking the "Get Started" button. The distance matrix API is now
+    grouped under the "Routes" API product.
 
->python deploy_tools.py -p
+    Once you have a key, go to your AWS lambda configuration page. Find
+    the environment variable section. Create a new environment variable
+    with the key ```GOOGLE_MAPS_API_KEY``` and the value should be your
+    personal key.
 
-This will generate the lambda_function.zip archive (two levels up in the directory), which you will need later.
+### Part 3: Amazon Developer
+1. Click **4. Endpoint** on the left.
+2. In **Service Endpoint Type**, select **AWS Lambda ARN** and paste the ARN 
+	from part 2 into the **default region** field.
+3. Leave everything else as is.
 
+### Part 4: Test
+Once you've completed Part 3, go to the **Test** tab. Here you can run sample
+voice queries using the **Service Simulator**. See usage below for some examples
+to test out.
