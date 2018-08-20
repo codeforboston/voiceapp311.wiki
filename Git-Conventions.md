@@ -1,4 +1,4 @@
-Please make sure you've done the following before putting in a pull request:
+Following the below recommendations will keep our repo clean and consistent:
 * Create a separate branch for your changes.
     * Use the following naming convention for your branch name:
         * lowercase, snake case description of your change
