@@ -1,5 +1,3 @@
-## Installation
-
 ### Installation Overview
 
 In order to create an Alexa skill we need to configure two main components: 
