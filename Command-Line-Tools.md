@@ -1,6 +1,13 @@
 ## Identity and Access Manager (IAM)
 
-In order to provide the below CLI tools access to 
+In order to provide the below CLI tools access to your Lambda function, you'll need to set up a user in the [Identity and Access Manager (IAM)](https://console.aws.amazon.com/iam/home).
+1. Go to the [Users section](https://console.aws.amazon.com/iam/home#/users).
+2. Click `Add User`.
+3. Give your user a name (it doesn't matter what, this is just used to identify it in IAM).
+4. Select both options under `Access Type` (Programmatic access, AWS Management Console access).
+5. In the permissions section, select `Attach existing policies directly`.
+6. Select `AWSLambdaFullAccess`.
+7. Review and create user.
 
 
 ***
