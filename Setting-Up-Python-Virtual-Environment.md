@@ -5,6 +5,32 @@ The two preferred ways to create virtual environments are [Anaconda](https://con
 ### Using Anaconda
 
 #### Linux
+```bash
+wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
+wget https://repo.anaconda.com/archive/Anaconda3-5.2.0-Linux-x86_64.sh
+bash Miniconda3-latest-Linux-x86_64.sh
+bash Anaconda-latest-Linux-x86_64.sh
+```
+Follow the installation instructions. Once done, restart the terminal so the changes make effect.
+
+Test your installation by running
+```bash
+conda list
+```
+
+Then you can create your virtual environment, activate the environment to work, and deactivate when done.
+```bash
+# to create a new environment
+conda create -n myenv python=3.6
+
+# to activate and do work
+conda activate myenv
+
+# to deactivate when done
+conda deactivate myenv
+
+```
+
 
 #### Mac-OS
 
