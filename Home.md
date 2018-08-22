@@ -1,4 +1,4 @@
-## Welcome to the voiceapp311 wiki!
+This wiki contains information related to the Boston Info Alexa skill, including basic background information about writing Alexa skills and information about how to set up your own copy of Boston Info and start adding intents.
 
-The voiceapp311 is the best way to ask Alexa how to find resources in Boston, MA. This wiki contains information to help you get started and changed the world!
+Use the sidebar to navigate.
 
