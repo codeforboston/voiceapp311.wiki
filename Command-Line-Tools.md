@@ -28,10 +28,8 @@ BostonInfo uses ASK CLI to programmatically upload and build the interaction mod
 To install the Amazon Skills Kit (ASK) command line interface, follow these instructions:
 [https://developer.amazon.com/docs/smapi/quick-start-alexa-skills-kit-command-line-interface.html](https://developer.amazon.com/docs/smapi/quick-start-alexa-skills-kit-command-line-interface.html)
 
-Note that you'll need to have [Node.js](https://nodejs.org) installed.
-
-[Node Package Manager (NPM)](https://www.npmjs.com/) will be installed with Node and you will use this to install ASK CLI.
-
-If you'd like to use an version manager for Node, [Node Version Manager (NVM)](https://github.com/creationix/nvm) is a popular choice. They don't support Windows, but list some Windows alternatives in the ReadMe.
-
-You'll also need to create a user in Amazon's [Identity and Access Manager (IAM)](https://console.aws.amazon.com/iam/home#/home). This provides ASK CLI access to your Alexa skills.
+Prerequisites:
+* You'll need to have [Node.js](https://nodejs.org) installed.
+    * [optional] If you'd like to use a version manager for Node, [Node Version Manager (NVM)](https://github.com/creationix/nvm) is a popular choice. They don't support Windows, but do list some Windows alternatives in the ReadMe.
+* [Node Package Manager (NPM)](https://www.npmjs.com/) will be installed with Node and you will use this to install ASK CLI.
+* You'll also need to create a user in Amazon's [Identity and Access Manager (IAM)](https://console.aws.amazon.com/iam/home#/home). This provides ASK CLI access to your Alexa skills.
