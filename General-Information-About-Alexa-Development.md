@@ -52,17 +52,15 @@ interacts with our skill.
 5. The Alexa Service Platform receives the response and conveys to the
    user using text-to-speech or the app display.
 
-## Python-specific Notes
+## Deployment Notes
+
+> Note: See [Deploying Your Skill](https://github.com/codeforboston/voiceapp311/wiki/Deploying-Updates-to-BostonInfo) to learn how we currently push code to our development environments.
 
 Because the python code in Boston Info's Lambda function uses external
 libraries, it must be uploaded as a .zip file.
 
 To generate this .zip file, we must install all of the required Python packages
-in the directory that contains 
-[our code](BostonData/lambda_function/lambda_function.py). 
-For this project, that directory is 
-[BostonData/lambda_function](BostonData/lambda_function). Amazon provides 
-instructions on how to do so: 
+in a directory that contains our code. Amazon provides instructions on how to do so: 
 [https://docs.aws.amazon.com/lambda/latest/dg/lambda-python-how-to-create-deployment-package.html](https://docs.aws.amazon.com/lambda/latest/dg/lambda-python-how-to-create-deployment-package.html)
 
 Once all the requisite libraries are installed, compress the contents of the
