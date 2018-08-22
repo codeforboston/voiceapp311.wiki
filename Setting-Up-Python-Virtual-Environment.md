@@ -4,7 +4,7 @@ The two preferred ways to create virtual environments are [Anaconda](https://con
 
 ### Using Anaconda
 
-#### Debian
+#### Linux
 
 #### Mac-OS
 
@@ -12,7 +12,7 @@ The two preferred ways to create virtual environments are [Anaconda](https://con
 
 ### Using Python Virtual Environment
 
-#### Debian
+#### Linux
 
 #### Mac-OS
 
