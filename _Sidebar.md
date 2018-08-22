@@ -7,5 +7,6 @@
     * [Part 4: Test](https://github.com/codeforboston/voiceapp311/wiki/Installation#part-4-test)
     * [Command Line Tools](https://github.com/codeforboston/voiceapp311/wiki/Command-Line-Tools)
 * **[Alexa Development Introduction](https://github.com/codeforboston/voiceapp311/wiki/General-Information-About-Alexa-Development)**
+* **[Deploying Your Skill](https://github.com/codeforboston/voiceapp311/wiki/Deploying-Updates-to-BostonInfo)**
 * **[Data Sources](https://github.com/codeforboston/voiceapp311/wiki/Data-Sources)**
 * **[Git Conventions](https://github.com/codeforboston/voiceapp311/wiki/Git-Conventions)**
