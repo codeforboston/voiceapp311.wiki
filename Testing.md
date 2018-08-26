@@ -25,21 +25,19 @@ test
                incorporated into test_constants.py
 ```
 
-### Creating an integration_test for some_intent.py:
+### Creating an integration_test for `some_intent.py`:
 
 
-1. import mycity.test.integration_tests.intent_test_mixins 
-     - contains common test functions like testing if response.output_speech
+1. import `mycity.test.integration_tests.intent_test_mixins`
+     - contains common test functions like testing if `response.output_speech`
      has an error message, the card title is correctly configured, etc.
-
-2. import mycity.test.integration_tests.intent_base_case
+2. import `mycity.test.integration_tests.intent_base_case`
     - does the setUp and tearDown common to all intents 
     - if you need to do some function patching or some other setup, overwrite
-    setUp and tearDown in child class, but don't forget to call super().setUp()
-    and super().tearDown(), respectively
-
+    setUp and tearDown in child class, but don't forget to call `super().setUp()`
+    and `super().tearDown()`
 3. if you need a return value for a mocked function, write and store it in
-mycity.test.test_constants and reference it as mycity.test.test_constants.SOME_VALUE.
+`mycity.test.test_constants` and reference it as `mycity.test.test_constants.SOME_VALUE`.
 
 ```
 class SomeIntentTestCase(mix_ins.RepromptTextTestMixIn,
