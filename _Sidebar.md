@@ -6,7 +6,7 @@
         * [slot](https://github.com/codeforboston/voiceapp311/wiki/General-Information-About-Alexa-Development#slot)
         * [Sample utterances](https://github.com/codeforboston/voiceapp311/wiki/General-Information-About-Alexa-Development#sample-utterances)
         * [Lambda](https://github.com/codeforboston/voiceapp311/wiki/General-Information-About-Alexa-Development#lambda)
-* **[Setting Up an Virtual Environment](./Setting-Up-Python-Virtual-Environment)**
+* **[Setting Up a Python Virtual Environment](./Setting-Up-Python-Virtual-Environment)**
     * [Anaconda](./Setting-Up-Python-Virtual-Environment#using-anaconda)
     * [Python Venv](./Setting-Up-Python-Virtual-Environment#using-python-virtual-environment)
 * **[Installation Instructions](https://github.com/codeforboston/voiceapp311/wiki/Installation)**
