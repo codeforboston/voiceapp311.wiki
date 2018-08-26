@@ -99,5 +99,4 @@ directory), which you will need later.
 
 ### Part 4: Test
 Once you've completed Part 3, go to the **Test** tab. Here you can run sample
-voice queries using the **Service Simulator**. See usage below for some examples
-to test out.
+voice queries using the **Service Simulator**.
