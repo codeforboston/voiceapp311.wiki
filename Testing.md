@@ -10,25 +10,20 @@ From the project root:
 
 ### Test Directory Structure
 
-> ```
-> test
-> |
-> |
-> |
-> ----unit_tests: unit-y tests 
-> |               (there are some integration-like tests here)
-> |
-> ----integration_tests: tests of intents with network resources mocked
-> |
-> |
-> ----test_constants.py: contains some file_paths and mocked_return_values
-> |                      for patched functions in integration_tests modules
-> |
-> |
-> |
-> ----test_data: mostly unused for now, most of the relevant data has been 
->                incorporated into test_constants.py
-> ```
+```
+test
+|
+|---unit_tests: unit-y tests 
+|               (there are some integration-like tests here)
+|
+|---integration_tests: tests of intents with network resources mocked
+|
+|---test_constants.py: contains some file_paths and mocked_return_values
+|                      for patched functions in integration_tests modules
+|
+|---test_data: mostly unused for now, most of the relevant data has been 
+               incorporated into test_constants.py
+```
 
 ### Creating an integration_test for some_intent.py:
 
@@ -46,24 +41,24 @@ From the project root:
 3. if you need a return value for a mocked function, write and store it in
 mycity.test.test_constants and reference it as mycity.test.test_constants.SOME_VALUE.
 
-> ```
-> class SomeIntentTestCase(mix_ins.RepromptTextTestMixIn,
-> 	                 mix_ins.TestForOutputSpeechErrorMixIn,
-> 			 base_case.IntentBaseCase):
+```
+class SomeIntentTestCase(mix_ins.RepromptTextTestMixIn,
+	                 mix_ins.TestForOutputSpeechErrorMixIn,
+			 base_case.IntentBaseCase):
 
->     intent_to_test = "SomeIntent"
->     returns_reprompt_text = False
+    intent_to_test = "SomeIntent"
+    returns_reprompt_text = False
 
->     def setUp(self): 
->         super().setUp() 
-> 	 ...patch whatever functions you need to
->         (don't forget to start the patch/es)...
+    def setUp(self): 
+        super().setUp() 
+	 ...patch whatever functions you need to
+        (don't forget to start the patch/es)...
 
->     def tearDown(self):
->         super().tearDown()
-> 	...stop all your patches...
+    def tearDown(self):
+        super().tearDown()
+	...stop all your patches...
 
->     def test_that_is_unique_to_this_intent(self): 
->         ...do whatever you need to! Mixed-in tests will rely on your setUp 
-> 	and tearDown for any needed patching tho
-> ```
+    def test_that_is_unique_to_this_intent(self): 
+        ...do whatever you need to! Mixed-in tests will rely on your setUp 
+	and tearDown for any needed patching tho
+```
