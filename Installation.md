@@ -86,7 +86,7 @@ directory), which you will need later.
     and clicking the "Get Started" button. The distance matrix API is now
     grouped under the "Routes" API product.
 
-    Once you have a key, go to your AWS lambda configuration page. Find
+        Once you have a key, go to your AWS lambda configuration page. Find
     the environment variable section. Create a new environment variable
     with the key `GOOGLE_MAPS_API_KEY` and the value should be your
     personal key.
