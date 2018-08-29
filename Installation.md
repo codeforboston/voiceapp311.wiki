@@ -77,9 +77,9 @@ directory), which you will need later.
 8. **Save**.
 9. In the upper right you'll see a **ARN**. Copy this and go back to the tab
    you have open from Part 1.
-10. Set up a Google API key environment key.
+10. Set up environment variables in Lambda.
     
-    Some of the intents require access to Google distance matrix which requires 
+    * Some of the intents require access to Google distance matrix which requires 
     an access key to the Google API. In order to run these skills you will
     need your own access key which can be created by going to the [Google
     Distance Matrix developer site](https://developers.google.com/maps/documentation/distance-matrix/start)
@@ -88,8 +88,11 @@ directory), which you will need later.
 
     Once you have a key, go to your AWS lambda configuration page. Find
     the environment variable section. Create a new environment variable
-    with the key ```GOOGLE_MAPS_API_KEY``` and the value should be your
+    with the key `GOOGLE_MAPS_API_KEY` and the value should be your
     personal key.
+
+* Our feedback skill currently pings a Slack channel with feedback messages. For this to work, you'll need to set up the following key: `SLACK_WEBHOOKS_URL`. You can get the value for this key from someone in the group (or you can create your own private channel to test on your own and use that). You can also just put a dummy value here and everything but the feedback intent should work.
+
 
 ### Part 3: Amazon Developer
 1. Click **4. Endpoint** on the left.
