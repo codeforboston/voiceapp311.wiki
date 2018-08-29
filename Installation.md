@@ -91,7 +91,7 @@ directory), which you will need later.
     with the key `GOOGLE_MAPS_API_KEY` and the value should be your
     personal key.
 
-* Our feedback skill currently pings a Slack channel with feedback messages. For this to work, you'll need to set up the following key: `SLACK_WEBHOOKS_URL`. You can get the value for this key from someone in the group (or you can create your own private channel to test on your own and use that). You can also just put a dummy value here and everything but the feedback intent should work.
+    * Our feedback skill currently pings a Slack channel with feedback messages. For this to work, you'll need to set up the following key: `SLACK_WEBHOOKS_URL`. You can get the value for this key from someone in the group (or you can create your own private channel to test on your own and use that). You can also just put a dummy value here and everything but the feedback intent should work.
 
 
 ### Part 3: Amazon Developer
