@@ -2,6 +2,8 @@ Setting up a virtual environment makes it easier for managing packages and runti
 
 The two preferred ways to create virtual environments are [Anaconda](https://conda.io/docs/user-guide/overview.html) and [Python Venv](https://docs.python.org/3/tutorial/venv.html).
 
+A good resource about using Conda is the [Conda Cheat Sheet](https://conda.io/docs/_downloads/conda-cheatsheet.pdf).
+ 
 ### Using Anaconda
 
 #### Linux
@@ -33,6 +35,34 @@ conda deactivate myenv
 
 
 #### Mac-OS
+```bash
+# to install Miniconda—In your Terminal window, run:
+bash Miniconda3-latest-MacOSX-x86_64.sh
+
+# to install Anaconda
+wget https://repo.continuum.io/anaconda/Anaconda3-3.7.0-Linux-x86_64.sh -O ~/anaconda.sh
+bash ~/anaconda.sh -b -p $HOME/anaconda
+export PATH="$HOME/anaconda/bin:$PATH"
+
+```
+Follow the prompts on the installer screens. If you are unsure about any setting, accept the defaults. You can change them later.
+
+Test your installation by running
+```bash
+conda list
+```
+Then you can create your virtual environment, activate the environment to work, and deactivate when done.
+```bash
+# to create a new environment
+conda create -n myenv python=3.6
+
+# to activate and do work
+conda activate myenv
+
+# to deactivate when done
+conda deactivate myenv
+
+```
 
 #### Windows
 
