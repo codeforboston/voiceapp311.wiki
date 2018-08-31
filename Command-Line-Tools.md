@@ -48,3 +48,6 @@ Prerequisites:
     * **[optional]** If you'd like to use a version manager for Node, [Node Version Manager (NVM)](https://github.com/creationix/nvm) is a popular choice. They don't support Windows, but do list some Windows alternatives in the ReadMe.
 * [Node Package Manager (NPM)](https://www.npmjs.com/) will be installed with Node and you will use this to install ASK CLI.
 * You'll also need to create a user in Amazon's [Identity and Access Manager (IAM)](https://console.aws.amazon.com/iam/home#/home). This provides ASK CLI access to your Alexa skills.
+
+> **Note:**
+> Make sure your version of ASK CLI is up to date. As of this writing (8.31.18), we are using ASK 1.4.2.
