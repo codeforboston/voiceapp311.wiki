@@ -22,13 +22,16 @@ This is a tedious process, so we wrote a script to automate it.
 
 Once the above is complete, you should be able to upload your current project code to Lambda and upload/build the interaction model with the following command:
 
-`python deploy_tools.py -f [your Lambda function name] -i`
+`python deploy_tools.py -f [your Lambda function name] -i [your Alexa skill ID]`
 
 You can find your Lambda function name in the `Function Name` column on the [Lambda main page](https://console.aws.amazon.com/lambda/home?region=us-east-1#/functions).
 
 This will:
 * Create the zip file with all necessary project code and dependencies and upload it to Lambda.
 * Upload the interaction model and build it.
+
+> **Note:**
+> You must either provide your skill ID after the `-i` flag like `-i amzn1.ask.skill.1234abc-fake-skill-hash` or define an environment variable called `BOSTON_INFO_SKILL_ID` whose value is the skill ID. If you pass the `-i` flag without a skill ID and the environment variable does not exist, the upload/build of your interaction model will fail.
 
 If you just want to upload/build the interaction model, use:
 
