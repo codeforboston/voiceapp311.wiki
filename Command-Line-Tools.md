@@ -32,6 +32,12 @@ DONE UPLOADING...
 ```
 > Note: The exact output text is dependent on your AWS CLI configuration, but if you see `DONE UPLOADING` you should be ok.
 
+> Note for users of Windows CMD shell:
+ 
+After installing awscli as above using pip, your system may not find aws when you run aws configure because aws is not in the existing path. If you find this is the case, uninstall awscli and re-install it without the --user switch.
+
+pip uninstall awscli
+pip install awscli --upgrade
 
 ***
 
@@ -51,3 +57,18 @@ Prerequisites:
 
 > **Note:**
 > Make sure your version of ASK CLI is up to date. As of this writing (8.31.18), we are using ASK 1.4.2.
+
+> Note for users of Windows CMD shell:
+
+When installing Amazon Skills Kit Command Line Interface, Windows CMD shell users may receive this message:
+MSBUILD : error MSB3411: Could not load the Visual C++ component "VCBuild.exe".
+If the component is not installed, either 1) install the Microsoft Windows SDK
+for Windows Server 2008 and .NET Framework 3.5, or 2) install Microsoft Visual
+Studio 2008. [C:\Users\Ali\AppData\Roaming\npm\node_modules\ask-cli\node_modu
+les\dtrace-provider\build\binding.sln]
+
+If you receive the above MSBUILD message, installing windows-build-tools could be a quick fix for the issue. Installing windows-build-tools also installs Python v2.7, but does not change the default Python version.
+
+npm install -g --production windows-build-tools
+
+Then, try installing the Amazon Skills Kit Command line Interface again.
