@@ -76,7 +76,7 @@ containing directory instead of its contents, this code is not available.
 
 ## Miscellaneous Alexa Skill Information
 
-Below we've listed some basic vocabulary that will be useful to know when working on an Alexa skill, along with a general overview of what happens when you invoke one of an Alexa skill's intents.
+Below we've listed some basic vocabulary that will be useful to know when working on an Alexa skill.
 
 ### ARN (Amazon Resource Name)
 From Amazon's documentation:
