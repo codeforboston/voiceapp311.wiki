@@ -76,21 +76,20 @@ conda deactivate myenv
 Download Python Venv. Follow the installation instructions to install Python Venv to the Windows environment and learn more about using it. It's assumed that you are using Python version 3. 
 
 Then you can create your virtual environment, activate the environment to work, and deactivate when done.
-
-To create a new environment
 ```
+# to create a new environment
 python -m venv <dir-name>
 ```
 
-To activate and do work
 ```
+# to activate and do work
 <dir-name>\Scripts\activate.bat
 ```
 
 Confirm your virtual environment is set up:
 Your prompt will show the name of your virtual environment in parentheses, and the path to the virtual environment's Scripts directory will precede the rest of your usual path.
 
-To deactivate when done
 ```
+# to deactivate when done
 <dir-name>\Scripts\deactivate.bat
 ```
