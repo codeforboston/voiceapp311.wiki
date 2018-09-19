@@ -73,15 +73,13 @@ conda deactivate myenv
 #### Mac-OS
 
 #### Windows
-Download Python Venv. Follow the installation instructions to install Python Venv to the Windows environment and learn more about using it. It's assumed that you are using Python version 3. 
+Download [Python Venv](https://docs.python.org/3/tutorial/venv.html). Follow the installation instructions to install Python Venv to the Windows environment and learn more about using it. It's assumed that you are using Python version 3. 
 
 Then you can create your virtual environment, activate the environment to work, and deactivate when done.
 ```
 # to create a new environment
 python -m venv <dir-name>
-```
 
-```
 # to activate and do work
 <dir-name>\Scripts\activate.bat
 ```
