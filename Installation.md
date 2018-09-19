@@ -36,7 +36,7 @@ directory), which you will need later.
 4. In the **Interaction Model** section of the skill:
    * In **Invocation name** section, put **boston info**.
    * In the **JSON editor** input box, paste the contents of 
-     [en_US.json](mycity/platforms/amazon/models/en_US.json).
+     [en_US.json](https://github.com/codeforboston/voiceapp311/blob/master/mycity/platforms/amazon/models/en_US.json).
    * Leave the **Slot Types** section blank.
    * Click **Save model**
 5. Click **3.Build Model** on the right or **Build Model** on the top.
