@@ -26,10 +26,10 @@ Then you can create your virtual environment, activate the environment to work, 
 conda create -n myenv python=3.6
 
 # to activate and do work
-conda activate myenv
+source activate myenv
 
 # to deactivate when done
-conda deactivate myenv
+source deactivate
 
 ```
 
