@@ -69,9 +69,7 @@ class SomeIntentTestCase(mix_ins.RepromptTextTestMixIn,
 ## Debugging with CloudWatch
 [Amazon CloudWatch](https://aws.amazon.com/cloudwatch/) is an online monitoring tool that collects data from your application in form of logs, metrics, and events.
 
-To get started, log into the CloudWatch tool [here](https://console.aws.amazon.com/cloudwatch/home). Then, select `Logs` from the navigation bar on the left.
+To get started, log into the CloudWatch tool [here](https://console.aws.amazon.com/cloudwatch/home). Then, select `Logs` from the navigation bar on the left. A log group should be visible `/aws/lambda/BostonData`.
 
-If you have run your skill at least once (either in the simulator or on a real device), a log group should be visible `/aws/lambda/BostonData`.
-
-Select the log group to view the `Log streams`. At each log stream, you will be able to see all requests and responses between your voice commands and AWS Lambda.
+Select the log group to view the `Log streams`. If you have run your skill at least once (either in the simulator or on a real device) you should see entries (log streams). At each log stream, you will be able to see all requests and responses between your voice commands and AWS Lambda.
 
