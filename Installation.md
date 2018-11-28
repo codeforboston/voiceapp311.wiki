@@ -79,17 +79,9 @@ directory), which you will need later.
    you have open from Part 1.
 10. Set up environment variables in Lambda.
     
-    * Some of the intents require access to Google distance matrix which requires 
-    an access key to the Google API. In order to run these skills you will
-    need your own access key which can be created by going to the [Google
-    Distance Matrix developer site](https://developers.google.com/maps/documentation/distance-matrix/start)
-    and clicking the "Get Started" button. The distance matrix API is now
-    grouped under the "Routes" API product.
-
-        Once you have a key, go to your AWS lambda configuration page. Find
-    the environment variable section. Create a new environment variable
-    with the key `GOOGLE_MAPS_API_KEY` and the value should be your
-    personal key.
+    * For location services, we use the ESRI ArcGIS APIs. Some of these APIs require authentication. We are currently waiting on to receive authentication information from the City of Boston. In the meantime, you can use the following two environment variables:
+ARCGIS_CLIENT_ID = ohV8JDNMhlt222YV
+ARCGIS_CLIENT_SECRET = baabf2fb50064f31872aa1c456aa44d0
 
     * Our feedback skill currently pings a Slack channel with feedback messages. For this to work, you'll need to set up the following key: `SLACK_WEBHOOKS_URL`. You can get the value for this key from someone in the group (or you can create your own private channel to test on your own and use that). You can also just put a dummy value here and everything but the feedback intent should work.
 
