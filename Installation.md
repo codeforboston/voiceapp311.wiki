@@ -80,8 +80,8 @@ directory), which you will need later.
 10. Set up environment variables in Lambda.
     
     * For location services, we use the ESRI ArcGIS APIs. Some of these APIs require authentication. We are currently waiting on to receive authentication information from the City of Boston. In the meantime, you can use the following two environment variables:
-1. ARCGIS_CLIENT_ID = ohV8JDNMhlt222YV
-2. ARCGIS_CLIENT_SECRET = baabf2fb50064f31872aa1c456aa44d0
+**ARCGIS_CLIENT_ID = ohV8JDNMhlt222YV**
+**ARCGIS_CLIENT_SECRET = baabf2fb50064f31872aa1c456aa44d0**
 
     * Our feedback skill currently pings a Slack channel with feedback messages. For this to work, you'll need to set up the following key: `SLACK_WEBHOOKS_URL`. You can get the value for this key from someone in the group (or you can create your own private channel to test on your own and use that). You can also just put a dummy value here and everything but the feedback intent should work.
 
