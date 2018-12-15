@@ -100,8 +100,8 @@ This will create the virtual environment in the `Envs` directory and activate
 it. You should see `(bostoninfo)` at the beginning of your command prompt.
 
 Consult the [command reference](https://virtualenvwrapper.readthedocs.io/en/latest/command_ref.html) for more commands. The two basic commands you need to activate and deactivate virtual environments after creating them are:
-* workon [env you want to activate] - without an argument this will list your available environments; with the name of an environment as its argument, it will activate that argument.
-* deactivate - Switch from a virtual environment to the system-installed version of Python.
+* `workon [env you want to activate]` - without an argument this will list your available environments; with the name of an environment as its argument, it will activate that argument.
+* `deactivate` - Switch from a virtual environment to the system-installed version of Python.
 
 
 #### Windows
