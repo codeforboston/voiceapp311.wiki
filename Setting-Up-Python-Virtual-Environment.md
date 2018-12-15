@@ -68,9 +68,41 @@ conda deactivate myenv
 
 ### Using Python Virtual Environment
 
-#### Linux
+#### Linux / Mac-OS
+We recommend using the [virtualenvwrapper](https://virtualenvwrapper.readthedocs.io)
+library to manage your Python environments. This tool wraps the virtualenv
+library ([virtualenv](https://virtualenv.pypa.io)) and provides
+a number of convenient tools.
 
-#### Mac-OS
+Note that the Python standard library provides [venv](https://docs.python.org/3/library/venv.html).
+This provides similar functionality to virtualenv, but has some limitations.
+
+You can use the the built-in library directly, but this guide will assume you
+are using the virtualenvwrapper library as it provides a number of convenient
+features.
+
+##### Installation
+See [https://virtualenvwrapper.readthedocs.io/en/latest/install.html](https://virtualenvwrapper.readthedocs.io/en/latest/install.html))
+
+Make sure to follow the setup instructions, which include setting up an
+`Envs` directory and adding the `virtualenvwrapper.sh` setup script to your
+path. Follow these instructions carefully.
+
+##### Usage
+
+Once the installation is complete, you have access to convenient commands to
+create and use virtual environments.
+
+To create a new virtual environment for this project called `bostoninfo` run:
+`mkvirtualenv bostoninfo`
+
+This will create the virtual environment in the `Envs` directory and activate
+it. You should see `(bostoninfo)` at the beginning of your command prompt.
+
+Consult the [command reference](https://virtualenvwrapper.readthedocs.io/en/latest/command_ref.html) for more commands. The two basic commands you need to activate and deactivate virtual environments after creating them are:
+    * workon [env you want to activate] - without an argument this will list your available environments; with the name of an environment as its argument, it will activate that argument.
+    * deactivate - Switch from a virtual environment to the system-installed version of Python.
+
 
 #### Windows
 Download [Python Venv](https://docs.python.org/3/tutorial/venv.html). Follow the installation instructions to install Python Venv to the Windows environment and learn more about using it. It's assumed that you are using Python version 3. 
