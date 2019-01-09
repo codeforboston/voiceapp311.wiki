@@ -6,6 +6,8 @@ A good resource about using Conda is the [Conda Cheat Sheet](https://conda.io/do
  
 ### Using Anaconda
 
+The instructions below are a summarized version from [Anaconda Install Instructions](https://conda.io/docs/user-guide/install/index.html)
+
 #### Linux
 ```bash
 wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
