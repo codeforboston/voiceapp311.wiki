@@ -8,8 +8,8 @@ A good resource about using Conda is the [Conda Cheat Sheet](https://conda.io/do
 
 #### Linux
 ```bash
-wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
-wget https://repo.anaconda.com/archive/Anaconda3-5.2.0-Linux-x86_64.sh
+wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+wget https://repo.continuum.io/archive/Anaconda3-2018.12-Linux-x86_64.sh
 bash Miniconda3-latest-Linux-x86_64.sh
 bash Anaconda-latest-Linux-x86_64.sh
 ```
