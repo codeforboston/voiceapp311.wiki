@@ -52,6 +52,10 @@ interacts with our skill.
 5. The Alexa Service Platform receives the response and conveys to the
    user using text-to-speech or the app display.
 
+This communication paradigm is shown below.
+
+![](https://3lhowb48prep40031529g5yj-wpengine.netdna-ssl.com/wp-content/uploads/2016/08/alexa_skills_kit_architecture_diagram-620x350.png)
+
 ## Deployment Notes
 
 > Note: See [Deploying Your Skill](https://github.com/codeforboston/voiceapp311/wiki/Deploying-Updates-to-BostonInfo) to learn how we currently push code to our development environments.
