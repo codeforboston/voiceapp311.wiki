@@ -42,3 +42,7 @@ If you just want to create the .zip file without uploading it, use:
 `python deploy_tools.py -p`
 
 (the .zip file will be saved in the base directory of the project)
+
+For help:
+
+`python deploy_tools.py -h`
