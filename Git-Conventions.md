@@ -10,4 +10,5 @@ Following the below recommendations will keep our repo clean and consistent:
         * [See "Squashing Commits"](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History)
 
 ### Unfamiliar with Git or need a refresh?
-Checkout this visual and practical tutorial https://learngitbranching.js.org/
+Checkout this visual and practical tutorial https://learngitbranching.js.org/ 
+and this [Git Cheat Sheet](https://about.gitlab.com/images/press/git-cheat-sheet.pdf)
