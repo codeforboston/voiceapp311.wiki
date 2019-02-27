@@ -125,3 +125,5 @@ Your prompt will show the name of your virtual environment in parentheses, and t
 # to deactivate when done
 <dir-name>\Scripts\deactivate.bat
 ```
+
+<p align="right"><a href="./Installation">Next</a></p>
