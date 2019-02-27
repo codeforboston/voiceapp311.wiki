@@ -73,3 +73,4 @@ To get started, log into the CloudWatch tool [here](https://console.aws.amazon.c
 
 Select the log group to view the `Log streams`. If you have run your skill at least once (either in the simulator or on a real device) you should see entries (log streams). At each log stream, you will be able to see all requests and responses between your voice commands and AWS Lambda.
 
+<p align="right"><a href="./Git-Conventions">Back</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<a href="./Current-Skills">Next</a></p>
