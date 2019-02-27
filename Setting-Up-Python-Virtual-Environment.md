@@ -126,4 +126,4 @@ Your prompt will show the name of your virtual environment in parentheses, and t
 <dir-name>\Scripts\deactivate.bat
 ```
 
-<p align="right"><a href="./Installation">Next</a></p>
+<p align="right"><a href="./General-Information-About-Alexa-Development">Back</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<a href="./Installation">Next</a></p>
