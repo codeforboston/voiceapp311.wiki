@@ -47,3 +47,5 @@ This is the former open data portal of the city of Boston.
 This API implemented the Socrata Open Data API. Socrata is a company that
 provides cloud-based data visualization and analysis tools for opening
 government data. **This portal is no longer being updated.**
+
+<p align="right"><a href="./Deploying-Updates-to-BostonInfo">Back</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<a href="./Git-Conventions">Next</a></p>
