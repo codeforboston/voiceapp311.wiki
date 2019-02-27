@@ -95,3 +95,5 @@ directory), which you will need later.
 ### Part 4: Test
 Once you've completed Part 3, go to the **Test** tab. Here you can run sample
 voice queries using the **Service Simulator**.
+
+<p align="right"><a href="./Setting-Up-Python-Virtual-Environment">Back</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<a href="./Deploying-Updates-to-BostonInfo">Next</a></p>
