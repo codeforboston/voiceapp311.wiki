@@ -46,3 +46,6 @@ If you just want to create the .zip file without uploading it, use:
 For help:
 
 `python deploy_tools.py -h`
+
+
+<p align="right"><a href="./Installation">Back</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<a href="./Data-Sources">Next</a></p>
