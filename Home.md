@@ -2,3 +2,5 @@ This wiki contains information related to the Boston Info Alexa skill, including
 
 Use the sidebar to navigate.
 
+
+<p align="right"><a href="./General-Information-About-Alexa-Development">Next</a></p>
