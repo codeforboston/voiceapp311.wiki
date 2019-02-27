@@ -12,3 +12,5 @@ Following the below recommendations will keep our repo clean and consistent:
 ### Unfamiliar with Git or need a refresh?
 Checkout this visual and practical tutorial https://learngitbranching.js.org/ 
 and this [Git Cheat Sheet](https://about.gitlab.com/images/press/git-cheat-sheet.pdf)
+
+<p align="right"><a href="./Data-Sources">Back</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<a href="./Testing-and-Debugging">Next</a></p>
