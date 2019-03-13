@@ -33,6 +33,7 @@ directory), which you will need later.
 2. Create a new **Alexa Skill** and name it Boston Info.
 3. In the **Choose a model** section, choose **Custom** and choose **Create skill**.
    Leave everything else as is, click **Save** at the bottom, then **Next**.
+4. Choose _Start from Scratch_ instead of the pre-existing templates
 4. In the **Interaction Model** section of the skill:
    * In **Invocation name** section, put **boston info**.
    * In the **JSON editor** input box, paste the contents of 
