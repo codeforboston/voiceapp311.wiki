@@ -85,5 +85,6 @@ distance = get_geodesic_distance(FEATURE1, FEATURE2)
 print(distance)  # in meters
 ```
 
-### Putting it all together
+### Putting it all together: Use cases
+#### Calculating the distance from an address to a feature
 TODO
