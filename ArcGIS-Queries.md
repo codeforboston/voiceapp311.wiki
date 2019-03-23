@@ -87,4 +87,28 @@ print(distance)  # in meters
 
 ### Putting it all together: Use cases
 #### Calculating the distance from an address to a feature
-TODO
+
+```python
+MILE = 1600  # meters
+DAY = datetime.datetime.today().strftime('%A')
+food_trucks_url = 'https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/food_trucks_schedule/FeatureServer/0'
+address = geocode_address('120 Boylston St')
+
+# This will return a list of all available food trucks in Boston
+trucks = get_feature_location(food_trucks_url, QUERY)
+
+# Filter features by attributes (in this case, Day = Today and Time = Lunch)
+trucks_today = []
+for t in trucks:
+  if(t['attributes']['Day'] == DAY and t['attributes']['Time'] == 'Lunch'):
+    trucks_today.append(t)
+
+# Print only features that are within a mile
+for t in trucks_today:
+  distance = get_geodesic_distance(address, t)
+  if distance <= MILE:
+    print(t['attributes']['Truck'] + ' is located at ' + \
+          t['attributes']['Loc'] + ' between ' + \
+          t['attributes']['Start_time'] + ' and ' + \
+          t['attributes']['End_time'] + '\n')
+```
