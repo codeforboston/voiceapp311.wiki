@@ -86,6 +86,8 @@ directory), which you will need later.
 
     * Our feedback skill currently pings a Slack channel with feedback messages. For this to work, you'll need to set up the following key: `SLACK_WEBHOOKS_URL`. You can get the value for this key from someone in the group (or you can create your own private channel to test on your own and use that). You can also just put a dummy value here and everything but the feedback intent should work.
 
+    * Some of our skills take a little longer to run. For local testing purposes you should increase your lambda time from the default 3 seconds to 1 minute to allow for intents to finish running.
+
 
 ### Part 3: Amazon Developer
 1. Click **4. Endpoint** on the left.
