@@ -85,7 +85,7 @@ directory), which you will need later.
 `ARCGIS_CLIENT_SECRET` = `baabf2fb50064f31872aa1c456aa44d0`
 
     * Our feedback skill currently pings a Slack channel with feedback messages. For this to work, you'll need to set up the following key: `SLACK_WEBHOOKS_URL`. You can get the value for this key from someone in the group (or you can create your own private channel to test on your own and use that). You can also just put a dummy value here and everything but the feedback intent should work.
-11. Some of our skills take a little longer to run. For local testing purposes you should increase your lambda time from the default 3 seconds to 1 minute to allow for intents to finish running.
+11. Some of our skills take a little longer to run. For local testing purposes you should increase your lambda Timeout from the default 3 seconds to 1 minute to allow for intents to finish running. The Timeout can be found in the basic settings.
 
 
 ### Part 3: Amazon Developer
