@@ -30,7 +30,7 @@ For a more user friendly list of our skills and a list of upcoming skills check 
 	- Uses the following SQL page to request information https://data.boston.gov/api/3/action/datastore_search_sql
 
 
-* **FoodTruckIntent** - This intent gets near-by food trucks for the given or stored Address. It only returns food trucks within 1-mile and returns the first 5 food trucks that it finds within that range to the user as well as the time-period that the food truck is expected to be at that location. 
+* **FoodTruckIntent** - This intent gets near-by food trucks for the given or stored Address. It only returns food trucks within 1-mile and returns the first 5 food trucks that it finds within that range to the user as well as the time-period that the food truck is expected to be at that location.
 	- Uses the following ARCGis to get the data https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/food_trucks_schedule/FeatureServer/0/
 
 * **FeedbackIntent** - This is used to provide feedback about the skill, including bug reports and suggestions for new intents. If a user triggers this they will be asked to leave a short bit of feedback. It does not require an address or any other arguements. However, a skill session must be active so that Alexa knows a user is talking about the Boston Info Skill or a user must specify that they want to give feedback for our skill. Alexa mostly handles this for us and it does not pull data from anywhere.
