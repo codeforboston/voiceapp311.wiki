@@ -20,6 +20,8 @@ connecting the two together.
 however the general workflow is the same.
 
 ### Before you start
+Our project runs using python 3. To get started, you should set up with a virtual environment. Instructions can be found [here](https://github.com/codeforboston/voiceapp311/wiki/Setting-Up-Python-Virtual-Environment). 
+
 Clone this repo and navigate to the **voiceapp311/mycity/mycity/deploy_tools**
 directory and run the following command using Python 3:
 ```
