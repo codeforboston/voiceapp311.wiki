@@ -1,7 +1,7 @@
 ### Intro to ArcGIS
 TODO
 
-### Oficial Documentation (Python API)
+### Official Documentation (Python API)
 https://esri.github.io/arcgis-python-api/apidoc/html/index.html
 
 ### Helper Functions
