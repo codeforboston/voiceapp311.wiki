@@ -62,7 +62,7 @@ directory), which you will need later.
 	for which Alexa Skill Kit is available.
 5. Under **Author from scratch** info:
    * give your Lambda the name **BostonData**
-   * For the runtime select **Python 3.6**
+   * For the runtime select **Python 3.7**
    * For the role, select **Choose existing role** and select 
      **lambda_basic_execution** (the role we created above).
 6. Under **Triggers**, click **Alexa Skills Kit** from the menu on the left
