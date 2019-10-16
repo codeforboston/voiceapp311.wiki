@@ -78,9 +78,8 @@ directory), which you will need later.
     * **Runtime**: Python 3.6
     * **Handler**: lambda_function.lambda_handler
 8. **Save**.
-9. In the upper right you'll see a **ARN**. Copy this and go back to the tab
-   you have open from Part 1.
-10. Set up environment variables in Lambda.
+
+9. Set up environment variables in Lambda.
     
     * For location services, we use the ESRI ArcGIS APIs. Some of these APIs require authentication. We are currently waiting on to receive authentication information from the City of Boston. In the meantime, you can use the following two environment variables:
 `ARCGIS_CLIENT_ID` = `ohV8JDNMhlt222YV` and
@@ -90,8 +89,10 @@ directory), which you will need later.
         * `SLACK_WEBHOOKS_URL`. You can get the value for this key from someone in the group (or you can create your own private channel to test on your own and use that). You can also just put a dummy value here and everything but the feedback intent should work.
         * `WHOAMI`. Set this to something to identify that it's your lambda function, such as your name, or github/slack handle. This is optional, but will default to `unknown` and that helps no one.
 
-11. Some of our skills take a little longer to run. For local testing purposes you should increase your lambda Timeout from the default 3 seconds to 1 minute to allow for intents to finish running. The Timeout can be found in the basic settings.
+10. Some of our skills take a little longer to run. For local testing purposes you should increase your lambda Timeout from the default 3 seconds to 1 minute to allow for intents to finish running. The Timeout can be found in the basic settings.
 
+11. In the upper right you'll see a **ARN**. Copy this and go back to the tab
+   you have open from Part 1.
 
 ### Part 3: Amazon Developer
 1. Click **4. Endpoint** on the left.
