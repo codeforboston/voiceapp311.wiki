@@ -96,7 +96,7 @@ directory), which you will need later.
 
 ### Part 3: Amazon Developer
 1. Click **4. Endpoint** on the left.
-2. In **Service Endpoint Type**, select **AWS Lambda ARN** and paste the ARN 
+2. In **Endpoint** Go to **Service Endpoint Type**, select **AWS Lambda ARN** and paste the ARN 
 	from part 2 into the **default region** field.
 3. Leave everything else as is.
 
