@@ -42,7 +42,10 @@ directory), which you will need later.
      [en_US.json](https://github.com/codeforboston/voiceapp311/blob/master/mycity/platforms/amazon/models/en_US.json).
    * Leave the **Slot Types** section blank.
    * Click **Save model**
-5. Click **3.Build Model** on the right or **Build Model** on the top.
+5. At the bottom of the left hand column, click "**PERMISSIONS**"
+   * Click the switch next to "**Device Address**" to request device address permissions.
+   * Click the switch next to "**Location Services**" to request device location permissions.
+5. Click **Build Model** on the right or **Build Model** on the top.
 6. Leave this tab open as you will enter information from your **Lambda** 
    function into the **Configuration** section later. 
 
