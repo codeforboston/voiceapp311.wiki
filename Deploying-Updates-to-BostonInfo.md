@@ -16,7 +16,7 @@ This is a tedious process, so we wrote a script to automate it.
 [deploy_tools.py](https://github.com/codeforboston/voiceapp311/blob/master/mycity/mycity/deploy_tools/deploy_tools.py) does all the work for us as long as we have a few things taken care of first:
 * Install and configure the two command line tools it uses:
     * AWS CLI [(installation instructions)](https://github.com/codeforboston/voiceapp311/wiki/Command-Line-Tools#aws-cli)
-    * ASK CLI [(installation instructions)](https://github.com/codeforboston/voiceapp311/wiki/Command-Line-Tools#ask-cli)
+    * ASK CLI [(installation instructions)](https://github.com/codeforboston/voiceapp311/wiki/Command-Line-Tools#ask-cli) **NOTE: We are currently working with v1 of ASK CLI, so install with `npm install -g ask-cli@1`**
 * Set up an environment variable called `BOSTON_INFO_SKILL_ID`, and assign to it the ID of our skill
     * To see the skill ID, click `View Skill ID` under the skill's name in the [Alexa developer console](https://developer.amazon.com/alexa/console/ask)
 
