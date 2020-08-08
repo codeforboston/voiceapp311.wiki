@@ -11,10 +11,6 @@
     * [Python Venv](./Setting-Up-Python-Virtual-Environment#using-python-virtual-environment)
 * **[Installation Instructions](https://github.com/codeforboston/voiceapp311/wiki/Installation)**
     * [Installation Overview](https://github.com/codeforboston/voiceapp311/wiki/Installation#installation-overview)
-    * [Part 1: Amazon Developer](https://github.com/codeforboston/voiceapp311/wiki/Installation#part-1-amazon-developer)
-    * [Part 2: AWS Lambda](https://github.com/codeforboston/voiceapp311/wiki/Installation#part-2-aws-lambda)
-    * [Part 3: Amazon Developer](https://github.com/codeforboston/voiceapp311/wiki/Installation#part-3-amazon-developer)
-    * [Part 4: Test](https://github.com/codeforboston/voiceapp311/wiki/Installation#part-4-test)
 * **[Deploying Your Skill](https://github.com/codeforboston/voiceapp311/wiki/Deploying-Updates-to-BostonInfo)**
     * [Command Line Tools](https://github.com/codeforboston/voiceapp311/wiki/Command-Line-Tools)
 * **[Data Sources](https://github.com/codeforboston/voiceapp311/wiki/Data-Sources)**
