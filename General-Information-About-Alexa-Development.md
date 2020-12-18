@@ -1,7 +1,7 @@
 ## Alexa skill execution overview
 
 This is basically a restatement of the guide at
-[https://moduscreate.com/build-an-alexa-skill-with-python-and-aws-lambda/](https://moduscreate.com/build-an-alexa-skill-with-python-and-aws-lambda/)
+[https://moduscreate.com/blog/build-an-alexa-skill-with-python-and-aws-lambda/](https://moduscreate.com/blog/build-an-alexa-skill-with-python-and-aws-lambda/)
 with some additional clarification. It traces the path of execution as a user 
 interacts with our skill.
 
